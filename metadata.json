@@ -1,0 +1,6 @@
+{
+  "name": "LedgerRent — Rental Management System",
+  "description": "Full-stack operational rental management system with Express, Mongoose, geo-spatial property search, verification workflows, live database explorer, audit logs, and PDF lease/receipt generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
